@@ -1,0 +1,5 @@
+s=input().strip()
+char1=input().strip()
+char2=input().strip()
+s=s.replace(char1,char2)
+print(s)
